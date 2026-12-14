@@ -1,0 +1,13 @@
+schema: "classroom50/repo-config/v1"
+classroom: "nit-programming-language-2026"
+assignment: "k1106"
+secret: "nmm2dsr0"
+owner:
+  username: "Shih-H"
+  id: 337914620
+  accepted_at: "2026-12-14T03:12:23Z"
+source:
+  owner: "nit-robotics-ProgrammingLanguage-2026"
+  owner_id: 326343566
+  repo: "template-task1106-file_csv_search"
+  branch: "main"
